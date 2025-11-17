@@ -26,7 +26,7 @@ A real-time face recognition attendance system built with Python, OpenCV, and dl
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Karanmeta/Project.git
+   git clone https://github.com/Sohampatel24/FACE-RECOGNITION-
    cd Project
    ```
 
